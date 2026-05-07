@@ -1,0 +1,4 @@
+interface:
+  display_name: "Developer Frustration Recovery"
+  short_description: "Recover when coding collaboration goes off track"
+  default_prompt: "Use $developer-frustration-recovery to audit this coding conversation for frustration signals and recover with a concrete next action."
